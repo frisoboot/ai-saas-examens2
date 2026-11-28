@@ -603,9 +603,9 @@ export const LandingPageNew: React.FC<LandingPageProps> = ({ onLogin }) => {
           <div className="grid md:grid-cols-3 gap-6 scroll-reveal">
             {[
               {
-                href: '/blog/eindexamen-tips-2026/',
-                title: '15 Bewezen Eindexamen Tips voor 2026 die Écht Werken',
-                description: 'Wil je hoger scoren op je eindexamen 2026? Ontdek 15 bewezen tips van leerlingen die al geslaagd zijn. Van plannen tot oefenen — alles wat werkt.',
+                href: '/blog/eindexamen-tips-2027/',
+                title: '15 Bewezen Eindexamen Tips voor 2027 die Écht Werken',
+                description: 'Wil je hoger scoren op je eindexamen 2027? Ontdek 15 bewezen tips van leerlingen die al geslaagd zijn. Van plannen tot oefenen — alles wat werkt.',
                 tag: 'Tips',
               },
               {
@@ -687,7 +687,7 @@ export const LandingPageNew: React.FC<LandingPageProps> = ({ onLogin }) => {
               <h4 className="text-white font-semibold text-sm mb-3">Meer</h4>
               <ul className="space-y-2 text-sm text-gray-400">
                 <li><a href="/blog/" className="hover:text-white transition-colors">Blog & tips</a></li>
-                <li><a href="/blog/eindexamen-tips-2026/" className="hover:text-white transition-colors">Eindexamen tips 2026</a></li>
+                <li><a href="/blog/eindexamen-tips-2027/" className="hover:text-white transition-colors">Eindexamen tips 2027</a></li>
                 <li><a href="/blog/hoe-oefen-je-eindexamen/" className="hover:text-white transition-colors">Hoe oefen je effectief</a></li>
                 <li><a href="/blog/bijles-vs-ai-examentrainer/" className="hover:text-white transition-colors">Bijles vs AI</a></li>
                 <li><a href="/privacy" className="hover:text-white transition-colors">Privacy</a></li>

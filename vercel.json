@@ -4,6 +4,10 @@
       "runtime": "@vercel/node@5.5.17"
     }
   },
+  "redirects": [
+    { "source": "/blog/eindexamen-tips-2026", "destination": "/blog/eindexamen-tips-2027/", "permanent": true },
+    { "source": "/blog/eindexamen-tips-2026/", "destination": "/blog/eindexamen-tips-2027/", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/wiskunde-eindexamen-oefenen", "destination": "/wiskunde-eindexamen-oefenen/index.html" },
     { "source": "/nederlands-eindexamen-oefenen", "destination": "/nederlands-eindexamen-oefenen/index.html" },
